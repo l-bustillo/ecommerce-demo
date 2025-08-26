@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Cart • My Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <a class="logo" href="./">🛍️ My Shop</a>
+      <ul>
+        <li><a href="products.html">Products</a></li>
+        <li><a class="active" href="cart.html">Cart <span id="cart-count" class="badge">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Your Cart</h1>
+    <div id="cart-empty" class="muted">Your cart is empty.</div>
+    <table id="cart-table" class="table" aria-live="polite"></table>
+
+<main class="container">
+  <h1>Your Cart</h1>
+  <div id="cart-empty" class="muted">Your cart is empty.</div>
+  <table id="cart-table" class="table" aria-live="polite"></table>
+
+  <!-- User Info Form -->
+  <section id="checkout-form">
+    <h2>Customer Info</h2>
+    <label>
+      Name <br />
+      <input type="text" id="cust-name" required />
+    </label>
+    <br /><br />
+    <label>
+      Email <br />
+      <input type="email" id="cust-email" required />
+    </label>
+  </section>
+
+  <div class="cart-actions">
+    <div class="total">
+      <strong>Total:</strong> <span id="cart-total">$0.00</span>
+    </div>
+    <div class="buttons">
+      <button id="clear-cart" class="btn ghost">Clear cart</button>
+      <button id="checkout" class="btn">Checkout</button>
+    </div>
+  </div>
+  <p class="muted small">
+    Demo checkout shows an order summary. For real payments, integrate PayPal Buttons (client-side) or Stripe (needs a backend).
+  </p>
+</main>
+
+
+
+    <div class="cart-actions">
+      <div class="total">
+        <strong>Total:</strong> <span id="cart-total">$0.00</span>
+      </div>
+      <div class="buttons">
+        <button id="clear-cart" class="btn ghost">Clear cart</button>
+        <button id="checkout" class="btn">Checkout</button>
+      </div>
+    </div>
+    <p class="muted small">
+      Demo checkout shows an order summary. For real payments, integrate PayPal Buttons (client-side) or Stripe (needs a backend).
+    </p>
+  </main>
+
+  <footer class="container footer">
+    <small>© <span id="year"></span> My Shop</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

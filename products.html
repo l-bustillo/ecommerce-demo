@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products • My Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <a class="logo" href="./">🛍️ My Shop</a>
+      <ul>
+        <li><a class="active" href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart <span id="cart-count" class="badge">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Products</h1>
+
+    <!-- Search input -->
+    <input 
+    type="search" 
+    id="search-box" 
+    placeholder="Search products..." 
+    class="search" 
+    aria-label="Search products"
+    />
+
+    <!-- Product grid -->
+    <div id="products-list" class="grid"></div>
+  </main>
+
+
+  <footer class="container footer">
+    <small>© <span id="year"></span> My Shop</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

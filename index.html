@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <a class="logo" href="./">🛍️ My Shop</a>
+      <ul>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart <span id="cart-count" class="badge">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Simple, fast, and affordable.</h1>
+      <p>Static e-commerce demo with a client-side cart on GitHub Pages.</p>
+      <a class="btn" href="products.html">Shop now</a>
+    </section>
+
+    <section class="features">
+      <div class="card"><h3>Static Hosting</h3><p>No server needed.</p></div>
+      <div class="card"><h3>Local Cart</h3><p>Cart stored in your browser.</p></div>
+      <div class="card"><h3>Easy to Customize</h3><p>Edit one product list.</p></div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <small>© <span id="year"></span> My Shop</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

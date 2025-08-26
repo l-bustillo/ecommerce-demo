@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=USD"></script>
+  <script src="https://js.stripe.com/v3/"></script>
+  <script async src="https://static-na.payments-amazon.com/OffAmazonPayments/us/js/Widgets.js"></script>
+
+</head>
+<body>
+  <header>
+    <h1>Checkout</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+  <h2>Your Information</h2>
+  <form id="checkout-form" class="checkout-form">
+    <label>
+      Name:
+      <input type="text" name="name" required />
+    </label>
+    <label>
+      Email:
+      <input type="email" name="email" required />
+    </label>
+    <label>
+      Address:
+      <textarea name="address" required></textarea>
+    </label>
+    <button type="submit" class="btn">Save Info</button>
+  </form>
+
+  <h2>Order Summary</h2>
+  <table class="cart-table">
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Qty</th>
+        <th>Price</th>
+        <th>Subtotal</th>
+      </tr>
+    </thead>
+    <tbody id="checkout-cart"></tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">Total</td>
+        <td id="checkout-total"></td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <button id="place-order" class="btn">Place Order</button>
+  <h2>Payment Options</h2>
+<div id="payment-buttons">
+  <!-- PayPal button will render here -->
+  <div id="paypal-button-container"></div>
+
+  <!-- Stripe button -->
+  <button id="stripe-button" class="btn">Pay with Stripe</button>
+
+  <!-- Amazon Pay button -->
+  <div id="amazonpay-button"></div>
+</div>
+
+</main>
+
+
+  <footer>
+    <p>&copy; 2025 My Shop</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
